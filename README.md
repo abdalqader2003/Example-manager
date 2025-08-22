@@ -1,12 +1,21 @@
 # Example Manager
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
+
 🚀 A simple Python project for practicing user authentication with styled console output.
 
+---
+
 ## 📌 Features
-- Console interface with colors and box styles.
-- Prompts the user for username and password.
-- Validates user credentials.
-- Displays a welcome message for the admin or an error for invalid login.
+| Feature        | Description                     |
+|----------------|---------------------------------|
+| 🎨 Colors      | Styled console output           |
+| 🔐 Login       | Username + Password validation  |
+| ✅ Status      | Admin welcome or error message  |
+
+---
 
 ## ▶️ How to Run
 1. Clone the repository:
